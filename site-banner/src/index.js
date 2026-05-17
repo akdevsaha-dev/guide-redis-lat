@@ -30,6 +30,7 @@ app.get("/banner/exists", async (req, res) => {
   res.json({ exists: Boolean(exists) });
 });
 
+console.log("I am creating this log");
 app.listen(3000, () => {
   console.log(`server is running on http://localhost:3000`);
 });
